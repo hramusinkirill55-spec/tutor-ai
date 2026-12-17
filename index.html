@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tutor AI — твой личный репетитор</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#fff;color:#202020}
+header{height:75px;border-bottom:1px solid #eee;display:flex;align-items:center;justify-content:space-between;padding:0 7%;position:sticky;top:0;background:#fff;z-index:5}
+.logo{font-size:25px;font-weight:800}.logo span{color:#f3bd25}
+nav{display:flex;gap:28px}nav a{color:#555;text-decoration:none;font-size:14px}
+.btn{background:#ffcf40;border:0;border-radius:12px;padding:13px 20px;font-weight:700;cursor:pointer}
+main{max-width:1100px;margin:auto;padding:65px 22px}
+.hero{text-align:center;padding:55px 0 65px}
+.tag{display:inline-block;background:#fff5d5;padding:9px 15px;border-radius:30px;font-size:13px;margin-bottom:25px}
+h1{font-size:clamp(38px,7vw,65px);line-height:1.08;letter-spacing:-2px}
+h1 span{color:#e9ae13}
+.subtitle{color:#777;max-width:550px;margin:22px auto;line-height:1.7}
+.hero .btn{font-size:16px;padding:16px 25px}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:17px;margin:25px 0 65px}
+.feature{border:1px solid #eee;border-radius:18px;padding:25px;background:#fff}
+.feature .emoji{font-size:27px}.feature h3{margin:15px 0 9px}.feature p{color:#777;font-size:14px;line-height:1.6}
+.section-title{text-align:center;font-size:30px;margin-bottom:12px}
+.section-sub{text-align:center;color:#888;margin-bottom:28px}
+.chat{max-width:760px;margin:0 auto;border:1px solid #eaeaea;border-radius:20px;overflow:hidden;box-shadow:0 12px 40px #0000000a}
+.chat-head{padding:18px 22px;border-bottom:1px solid #eee;display:flex;align-items:center;gap:12px}
+.avatar{width:39px;height:39px;background:#ffdc75;border-radius:13px;display:grid;place-items:center;font-size:20px}
+.status{font-size:12px;color:#20a56b;margin-top:4px}
+.messages{padding:22px;min-height:210px;background:#fffefa}
+.message{padding:13px 16px;border-radius:15px;margin:10px 0;max-width:85%;line-height:1.5;font-size:14px}
+.bot{background:#f5f5f5}.user{background:#ffedb4;margin-left:auto}
+.composer{padding:15px;border-top:1px solid #eee;display:flex;gap:9px;align-items:center}
+.composer input{flex:1;min-width:0;border:0;outline:0;padding:13px;font-size:14px}
+.send{background:#ffcf40;border:0;border-radius:12px;padding:13px 17px;cursor:pointer}
+.voice{display:block;margin:20px auto 0;border:1px solid #eee;background:#fff;border-radius:30px;padding:13px 22px;cursor:pointer}
+footer{text-align:center;color:#999;padding:35px;border-top:1px solid #eee;font-size:13px}
+@media(max-width:650px){nav{display:none}.features{grid-template-columns:1fr}main{padding-top:35px}.hero{padding-top:35px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">Tutor<span>AI</span></div>
+ <nav>
+  <a href="#features">Возможности</a>
+  <a href="#tutor">Репетитор</a>
+  <a href="#about">О проекте</a>
+ </nav>
+ <button class="btn" onclick="document.querySelector('#tutor').scrollIntoView({behavior:'smooth'})">Начать</button>
+</header>
+
+<main>
+ <section class="hero">
+  <div class="tag">✨ Учёба становится проще</div>
+  <h1>Твой личный<br><span>ИИ-репетитор</span></h1>
+  <p class="subtitle">Разбирай сложные темы, решай задания и учись в собственном темпе. Твой помощник по школьным предметам всегда рядом.</p>
+  <button class="btn" onclick="document.querySelector('#tutor').scrollIntoView({behavior:'smooth'})">Попробовать бесплатно →</button>
+ </section>
+
+ <section id="features">
+  <h2 class="section-title">Всё для эффективной учёбы</h2>
+  <p class="section-sub">Не просто ответы — настоящее понимание.</p>
+  <div class="features">
+   <div class="feature"><div class="emoji">💬</div><h3>Умный чат</h3><p>Задавай вопросы и получай понятные объяснения сложных тем.</p></div>
+   <div class="feature"><div class="emoji">📸</div><h3>Фото заданий</h3><p>Загружай фотографии задач и разбирай их по шагам.</p></div>
+   <div class="feature"><div class="emoji">🎙️</div><h3>Голосовой режим</h3><p>Общайся с репетитором голосом. Функция появится в следующих версиях.</p></div>
+   <div class="feature"><div class="emoji">🧠</div><h3>Научи меня</h3><p>Объясняй тему ИИ, а он будет задавать вопросы и проверять понимание.</p></div>
+   <div class="feature"><div class="emoji">📚</div><h3>Все предметы</h3><p>Математика, физика, химия, история, биология и другие предметы.</p></div>
+   <div class="feature"><div class="emoji">📈</div><h3>Твой прогресс</h3><p>Следи за темами, которые уже освоил, и развивай свои знания.</p></div>
+  </div>
+ </section>
+
+ <section id="tutor">
+  <h2 class="section-title">Попробуй Tutor AI</h2>
+  <p class="section-sub">Здесь будет твой личный учебный помощник.</p>
+  <div class="chat">
+   <div class="chat-head">
+    <div class="avatar">🎓</div>
+    <div><b>Tutor AI</b><div class="status">● Учебный демонстрационный режим</div></div>
+   </div>
+   <div class="messages" id="messages">
+    <div class="message bot">Привет! 👋 Я Tutor AI. Напиши, какую тему хочешь изучить, и мы разберём её вместе!</div>
+   </div>
+   <div class="composer">
+    <input id="question" placeholder="Напиши свой вопрос..." onkeydown="if(event.key==='Enter')sendMessage()">
+    <button class="send" onclick="sendMessage()">➤</button>
+   </div>
+  </div>
+  <button class="voice" onclick="alert('Голосовой режим подключим на следующем этапе разработки!')">🎙️ Голосовой режим</button>
+ </section>
+
+ <section id="about" style="text-align:center;padding:75px 0 25px">
+  <h2 class="section-title">Учись с интересом</h2>
+  <p class="subtitle">Tutor AI — проект, который помогает школьникам лучше понимать учебные материалы и самостоятельно находить ответы.</p>
+ </section>
+</main>
+
+<footer>© 2026 Tutor AI. Учись в своём темпе.</footer>
+
+<script>
+function sendMessage(){
+ const input=document.getElementById('question');
+ const value=input.value.trim();
+ if(!value)return;
+ const messages=document.getElementById('messages');
+ const user=document.createElement('div');
+ user.className='message user';
+ user.textContent=value;
+ messages.appendChild(user);
+ input.value='';
+ const answer=document.createElement('div');
+ answer.className='message bot';
+ answer.textContent='Спасибо за вопрос! Это пока демонстрационная версия интерфейса. На следующем этапе подключим настоящий искусственный интеллект, который сможет отвечать на твои вопросы.';
+ messages.appendChild(answer);
+ messages.scrollTop=messages.scrollHeight;
+}
+</script>
+</body>
+</html>
